@@ -1,6 +1,6 @@
 const input = require('prompt-sync')();
 let senhaCorreta = 2569;
-let tentativas = "3";
+let tentativas = 3;
 // 1ª tentativa
 let senha = Number(input("Digite a senha: "));
 
